@@ -7,6 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/cosmtrek/air v1.52.1
 	github.com/labstack/echo/v4 v4.16.6
+	github.com/labstack/echo/v5 v5.5.0
 	golang.org/x/tools v0.54.0
 )
 
